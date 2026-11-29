@@ -1929,7 +1929,7 @@
 		)
 		(uuid "f957576f-cd90-4e08-a647-3c8814fb7f84")
 	)
-	(label "B2{slash}B"
+	(label "UP"
 		(at 185.42 91.44 180)
 		(effects
 			(font
@@ -1979,7 +1979,7 @@
 		)
 		(uuid "144323eb-8ed9-4382-acaf-ecedffaccd67")
 	)
-	(label "DOWN"
+	(label "A1{slash}HOME"
 		(at 185.42 81.28 180)
 		(effects
 			(font
@@ -2099,7 +2099,7 @@
 		)
 		(uuid "4af3df22-8207-49d0-a8fc-36d6504d893f")
 	)
-	(label "LEFT"
+	(label "DOWN"
 		(at 185.42 86.36 180)
 		(effects
 			(font
@@ -2119,7 +2119,7 @@
 		)
 		(uuid "4d1e5f82-9b89-4033-9f6a-9218b18a9e67")
 	)
-	(label "RIGHT"
+	(label "LEFT"
 		(at 185.42 83.82 180)
 		(effects
 			(font
@@ -2129,7 +2129,7 @@
 		)
 		(uuid "61711bb6-17d2-4976-9257-ff7bb5cba0ab")
 	)
-	(label "UP"
+	(label "A2{slash}TOUCHPAD"
 		(at 185.42 78.74 180)
 		(effects
 			(font
@@ -2189,7 +2189,7 @@
 		)
 		(uuid "978df595-f1a4-47fe-86b2-f50c95f94d1c")
 	)
-	(label "B1{slash}A"
+	(label "RIGHT"
 		(at 185.42 88.9 180)
 		(effects
 			(font
@@ -2209,7 +2209,7 @@
 		)
 		(uuid "b6044e7f-e83c-4ed8-ad3d-606233f8676f")
 	)
-	(label "A2{slash}TOUCHPAD"
+	(label "B2{slash}B"
 		(at 236.22 88.9 0)
 		(effects
 			(font
@@ -2249,7 +2249,7 @@
 		)
 		(uuid "d2bc06af-bdf8-4863-80a7-520fc409658b")
 	)
-	(label "A1{slash}HOME"
+	(label "B1{slash}A"
 		(at 236.22 86.36 0)
 		(effects
 			(font
