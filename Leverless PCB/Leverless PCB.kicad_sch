@@ -2209,7 +2209,7 @@
 		)
 		(uuid "b6044e7f-e83c-4ed8-ad3d-606233f8676f")
 	)
-	(label "R3"
+	(label "L3"
 		(at 236.22 88.9 0)
 		(effects
 			(font
@@ -2249,7 +2249,7 @@
 		)
 		(uuid "d2bc06af-bdf8-4863-80a7-520fc409658b")
 	)
-	(label "L3"
+	(label "R3"
 		(at 236.22 86.36 0)
 		(effects
 			(font
