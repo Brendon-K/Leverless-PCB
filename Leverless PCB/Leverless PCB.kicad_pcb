@@ -14836,6 +14836,18 @@
 		(layer "User.1")
 		(uuid "a69fa5c8-5e78-4ca2-b77b-247d03e96eed")
 	)
+	(gr_text "v1"
+		(at 95 53 0)
+		(layer "F.SilkS")
+		(uuid "05204bf5-d00a-4904-931d-87984f714e8f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
 	(segment
 		(start 190 83.5)
 		(end 186.236 87.264)

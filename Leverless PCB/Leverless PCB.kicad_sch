@@ -1381,7 +1381,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 123.19) (xy 88.9 123.19)
+			(xy 39.37 123.19) (xy 41.91 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1401,7 +1401,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 74.93) (xy 76.2 74.93)
+			(xy 73.66 95.25) (xy 76.2 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1511,7 +1511,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 107.95) (xy 88.9 107.95)
+			(xy 39.37 138.43) (xy 41.91 138.43)
 		)
 		(stroke
 			(width 0)
@@ -1531,7 +1531,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 123.19) (xy 41.91 123.19)
+			(xy 86.36 73.66) (xy 88.9 73.66)
 		)
 		(stroke
 			(width 0)
@@ -1591,7 +1591,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 138.43) (xy 41.91 138.43)
+			(xy 86.36 85.09) (xy 88.9 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1691,7 +1691,7 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 138.43) (xy 29.21 138.43)
+			(xy 73.66 85.09) (xy 76.2 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1701,7 +1701,7 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 123.19) (xy 29.21 123.19)
+			(xy 73.66 73.66) (xy 76.2 73.66)
 		)
 		(stroke
 			(width 0)
@@ -1731,7 +1731,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 107.95) (xy 76.2 107.95)
+			(xy 26.67 138.43) (xy 29.21 138.43)
 		)
 		(stroke
 			(width 0)
@@ -1751,7 +1751,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 91.44) (xy 76.2 91.44)
+			(xy 73.66 105.41) (xy 76.2 105.41)
 		)
 		(stroke
 			(width 0)
@@ -1771,7 +1771,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 91.44) (xy 88.9 91.44)
+			(xy 86.36 105.41) (xy 88.9 105.41)
 		)
 		(stroke
 			(width 0)
@@ -1821,7 +1821,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 123.19) (xy 76.2 123.19)
+			(xy 26.67 123.19) (xy 29.21 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1871,7 +1871,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 74.93) (xy 88.9 74.93)
+			(xy 86.36 95.25) (xy 88.9 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2000,7 +2000,7 @@
 		(uuid "16b9ac77-060f-428f-9af7-a2e54413c9f1")
 	)
 	(label "B3{slash}X"
-		(at 88.9 74.93 0)
+		(at 88.9 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2010,7 +2010,7 @@
 		(uuid "1c4d1f8d-ca15-4fe3-9b08-052d8c9e6576")
 	)
 	(label "L1"
-		(at 88.9 123.19 0)
+		(at 41.91 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2030,7 +2030,7 @@
 		(uuid "37802af7-7659-454b-a18b-6ea4388f898b")
 	)
 	(label "R1"
-		(at 88.9 107.95 0)
+		(at 41.91 138.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2040,7 +2040,7 @@
 		(uuid "3cc985b8-5645-4f5c-927b-49799378b189")
 	)
 	(label "B2{slash}B"
-		(at 41.91 138.43 0)
+		(at 88.9 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2080,7 +2080,7 @@
 		(uuid "446cd3f1-5dd8-4e6e-b283-e70703bcc3c7")
 	)
 	(label "B1{slash}A"
-		(at 41.91 123.19 0)
+		(at 88.9 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2230,7 +2230,7 @@
 		(uuid "b9fc7286-c3bd-4ef6-b229-128dbfdbfeab")
 	)
 	(label "B4{slash}Y"
-		(at 88.9 91.44 0)
+		(at 88.9 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2881,7 +2881,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 73.66 107.95 270)
+		(at 26.67 138.43 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2892,7 +2892,7 @@
 		(fields_autoplaced yes)
 		(uuid "2a2099fe-e0fb-495e-bd5a-ba219aabacfb")
 		(property "Reference" "#PWR012"
-			(at 67.31 107.95 0)
+			(at 20.32 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2903,7 +2903,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 69.85 107.9499 90)
+			(at 22.86 138.4299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2914,7 +2914,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 73.66 107.95 0)
+			(at 26.67 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2925,7 +2925,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 107.95 0)
+			(at 26.67 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2936,7 +2936,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 73.66 107.95 0)
+			(at 26.67 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2960,7 +2960,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 81.28 74.93 0)
+		(at 81.28 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2971,7 +2971,7 @@
 		(fields_autoplaced yes)
 		(uuid "2a25fef1-b51d-408e-87e5-7ee4c7e16092")
 		(property "Reference" "SW9"
-			(at 81.28 67.31 0)
+			(at 81.28 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2981,7 +2981,7 @@
 			)
 		)
 		(property "Value" "SW_Push_B3"
-			(at 81.28 69.85 0)
+			(at 81.28 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2991,7 +2991,7 @@
 			)
 		)
 		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
-			(at 81.28 69.85 0)
+			(at 81.28 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3002,7 +3002,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 69.85 0)
+			(at 81.28 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3013,7 +3013,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 81.28 74.93 0)
+			(at 81.28 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3040,7 +3040,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 34.29 138.43 0)
+		(at 81.28 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3051,7 +3051,7 @@
 		(fields_autoplaced yes)
 		(uuid "2c1b426f-3cbb-400c-8ba2-f3e893630544")
 		(property "Reference" "SW6"
-			(at 34.29 130.81 0)
+			(at 81.28 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3061,7 +3061,7 @@
 			)
 		)
 		(property "Value" "SW_Push_B2"
-			(at 34.29 133.35 0)
+			(at 81.28 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3071,7 +3071,7 @@
 			)
 		)
 		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
-			(at 34.29 133.35 0)
+			(at 81.28 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3082,7 +3082,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 34.29 133.35 0)
+			(at 81.28 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3093,7 +3093,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 34.29 138.43 0)
+			(at 81.28 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3278,7 +3278,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 73.66 91.44 270)
+		(at 73.66 105.41 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3289,7 +3289,7 @@
 		(fields_autoplaced yes)
 		(uuid "593447fd-ed55-4a4d-97aa-6aa30e4c80f3")
 		(property "Reference" "#PWR013"
-			(at 67.31 91.44 0)
+			(at 67.31 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3300,7 +3300,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 69.85 91.4399 90)
+			(at 69.85 105.4099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3311,7 +3311,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 73.66 91.44 0)
+			(at 73.66 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3322,7 +3322,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 91.44 0)
+			(at 73.66 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3333,7 +3333,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 73.66 91.44 0)
+			(at 73.66 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3437,7 +3437,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 73.66 123.19 270)
+		(at 26.67 123.19 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3448,7 +3448,7 @@
 		(fields_autoplaced yes)
 		(uuid "6588b750-a8c2-41e0-81aa-519ac0a7dbf0")
 		(property "Reference" "#PWR09"
-			(at 67.31 123.19 0)
+			(at 20.32 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3459,7 +3459,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 69.85 123.1899 90)
+			(at 22.86 123.1899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3470,7 +3470,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 73.66 123.19 0)
+			(at 26.67 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3481,7 +3481,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 123.19 0)
+			(at 26.67 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3492,7 +3492,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 73.66 123.19 0)
+			(at 26.67 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3676,7 +3676,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 81.28 91.44 0)
+		(at 81.28 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3687,7 +3687,7 @@
 		(fields_autoplaced yes)
 		(uuid "8b5edc76-35a6-41b0-961d-78a373c20719")
 		(property "Reference" "SW10"
-			(at 81.28 83.82 0)
+			(at 81.28 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3697,7 +3697,7 @@
 			)
 		)
 		(property "Value" "SW_Push_B4"
-			(at 81.28 86.36 0)
+			(at 81.28 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3707,7 +3707,7 @@
 			)
 		)
 		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
-			(at 81.28 86.36 0)
+			(at 81.28 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3718,7 +3718,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 86.36 0)
+			(at 81.28 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3729,7 +3729,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 81.28 91.44 0)
+			(at 81.28 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3756,7 +3756,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 26.67 123.19 270)
+		(at 73.66 73.66 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3767,7 +3767,7 @@
 		(fields_autoplaced yes)
 		(uuid "8c2f29a2-2470-47de-901a-df8f0d2586a8")
 		(property "Reference" "#PWR06"
-			(at 20.32 123.19 0)
+			(at 67.31 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3778,7 +3778,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 22.86 123.1899 90)
+			(at 69.85 73.6599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3789,7 +3789,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 26.67 123.19 0)
+			(at 73.66 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3800,7 +3800,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 123.19 0)
+			(at 73.66 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3811,7 +3811,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 26.67 123.19 0)
+			(at 73.66 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3835,7 +3835,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 73.66 74.93 270)
+		(at 73.66 95.25 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3846,7 +3846,7 @@
 		(fields_autoplaced yes)
 		(uuid "8faa2503-97af-4a32-9723-80786a64a022")
 		(property "Reference" "#PWR017"
-			(at 67.31 74.93 0)
+			(at 67.31 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3857,7 +3857,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 69.85 74.9299 90)
+			(at 69.85 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3868,7 +3868,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 73.66 74.93 0)
+			(at 73.66 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3879,7 +3879,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 74.93 0)
+			(at 73.66 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3890,7 +3890,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 73.66 74.93 0)
+			(at 73.66 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4311,7 +4311,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 81.28 123.19 0)
+		(at 34.29 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4322,7 +4322,7 @@
 		(fields_autoplaced yes)
 		(uuid "afda09fb-f45d-4d4b-9c09-47c842af40d8")
 		(property "Reference" "SW12"
-			(at 81.28 115.57 0)
+			(at 34.29 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4332,7 +4332,7 @@
 			)
 		)
 		(property "Value" "SW_Push_L1"
-			(at 81.28 118.11 0)
+			(at 34.29 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4342,7 +4342,7 @@
 			)
 		)
 		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
-			(at 81.28 118.11 0)
+			(at 34.29 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4353,7 +4353,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 118.11 0)
+			(at 34.29 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4364,7 +4364,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 81.28 123.19 0)
+			(at 34.29 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4391,7 +4391,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 26.67 138.43 270)
+		(at 73.66 85.09 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4402,7 +4402,7 @@
 		(fields_autoplaced yes)
 		(uuid "c53545cd-ff2d-46a4-9037-224c2a15266c")
 		(property "Reference" "#PWR07"
-			(at 20.32 138.43 0)
+			(at 67.31 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4413,7 +4413,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 22.86 138.4299 90)
+			(at 69.85 85.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4424,7 +4424,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 26.67 138.43 0)
+			(at 73.66 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4435,7 +4435,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 138.43 0)
+			(at 73.66 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4446,7 +4446,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 26.67 138.43 0)
+			(at 73.66 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4629,7 +4629,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 81.28 107.95 0)
+		(at 34.29 138.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4640,7 +4640,7 @@
 		(fields_autoplaced yes)
 		(uuid "dac49477-4808-4ed6-8356-38cb7b0fd096")
 		(property "Reference" "SW11"
-			(at 81.28 100.33 0)
+			(at 34.29 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4650,7 +4650,7 @@
 			)
 		)
 		(property "Value" "SW_Push_R1"
-			(at 81.28 102.87 0)
+			(at 34.29 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4660,7 +4660,7 @@
 			)
 		)
 		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
-			(at 81.28 102.87 0)
+			(at 34.29 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4671,7 +4671,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 102.87 0)
+			(at 34.29 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4682,7 +4682,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 81.28 107.95 0)
+			(at 34.29 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4949,7 +4949,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 34.29 123.19 0)
+		(at 81.28 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4960,7 +4960,7 @@
 		(fields_autoplaced yes)
 		(uuid "e78e0af5-3c1b-47f5-b13a-9b46d21a3bba")
 		(property "Reference" "SW5"
-			(at 34.29 115.57 0)
+			(at 81.28 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4970,7 +4970,7 @@
 			)
 		)
 		(property "Value" "SW_Push_B1"
-			(at 34.29 118.11 0)
+			(at 81.28 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4980,7 +4980,7 @@
 			)
 		)
 		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
-			(at 34.29 118.11 0)
+			(at 81.28 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4991,7 +4991,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 34.29 118.11 0)
+			(at 81.28 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5002,7 +5002,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 34.29 123.19 0)
+			(at 81.28 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
