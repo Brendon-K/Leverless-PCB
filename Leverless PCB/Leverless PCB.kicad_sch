@@ -2990,7 +2990,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
+		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX"
 			(at 81.28 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3070,7 +3070,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
+		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX"
 			(at 81.28 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -3387,7 +3387,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
+		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX"
 			(at 132.08 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -3546,7 +3546,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
+		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX"
 			(at 132.08 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3626,7 +3626,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
+		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX"
 			(at 34.29 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -3706,7 +3706,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
+		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX"
 			(at 81.28 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3944,7 +3944,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
+		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX"
 			(at 132.08 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -4024,7 +4024,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
+		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX"
 			(at 132.08 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4341,7 +4341,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
+		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX"
 			(at 34.29 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -4500,7 +4500,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
+		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX"
 			(at 34.29 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4659,7 +4659,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
+		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX"
 			(at 34.29 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4739,7 +4739,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
+		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX"
 			(at 132.08 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -4819,7 +4819,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
+		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX"
 			(at 81.28 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4899,7 +4899,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
+		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX"
 			(at 81.28 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -4979,7 +4979,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
+		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX"
 			(at 81.28 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5059,7 +5059,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
+		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX"
 			(at 34.29 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -5218,7 +5218,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
+		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX"
 			(at 34.29 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -5269,6 +5269,7 @@
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 34.29 58.42 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5276,7 +5277,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f2c4f236-4bb8-44bd-82bf-fd220b5ec4c5")
 		(property "Reference" "SW1"
 			(at 34.29 50.8 0)
@@ -5298,7 +5298,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX_platemount"
+		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_MX"
 			(at 34.29 53.34 0)
 			(hide yes)
 			(show_name no)
