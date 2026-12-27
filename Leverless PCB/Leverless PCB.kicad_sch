@@ -2049,7 +2049,7 @@
 		)
 		(uuid "3f1dd1e9-bcab-4a10-8612-95ab5c1dbdbd")
 	)
-	(label "S2{slash}SELECT"
+	(label "S1{slash}SELECT"
 		(at 236.22 83.82 0)
 		(effects
 			(font
@@ -2059,7 +2059,7 @@
 		)
 		(uuid "41bf36cc-a08b-436b-abed-b23c35f86875")
 	)
-	(label "S2{slash}SELECT"
+	(label "S2{slash}START"
 		(at 139.7 58.42 0)
 		(effects
 			(font
@@ -2089,7 +2089,7 @@
 		)
 		(uuid "47ba0f1f-9fad-42fc-9189-6cafd7a4333f")
 	)
-	(label "S1{slash}START"
+	(label "S2{slash}START"
 		(at 236.22 81.28 0)
 		(effects
 			(font
@@ -2219,7 +2219,7 @@
 		)
 		(uuid "b8dd839c-53d6-465f-9ba3-afd846e99905")
 	)
-	(label "S1{slash}START"
+	(label "S1{slash}SELECT"
 		(at 88.9 138.43 0)
 		(effects
 			(font
