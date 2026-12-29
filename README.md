@@ -8,7 +8,7 @@ Footprint Sources
 
 Next V:
 - [x] pcb mount switch holes
-- [ ] label pins on pi?
+- [x] label pins on pi
 - [x] align holes better
 - [x] S1 and S2 are inverted
 - [ ] find better pcb switches for options (need to measure button height first I think)
