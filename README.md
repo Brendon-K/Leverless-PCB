@@ -15,3 +15,4 @@ Next V:
 - [ ] LEDs?
 - [ ] Turbo?
 - [ ] Add silkscreen for screw/mount holes to denote diameter of screw
+- [ ] Change PCB edge and button layout to make spacings reasonable numbers
