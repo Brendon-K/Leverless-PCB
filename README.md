@@ -14,5 +14,5 @@ Next V:
 - [ ] find better pcb switches for options (need to measure button height first I think)
 - [ ] LEDs?
 - [ ] Turbo?
-- [ ] Add silkscreen for screw/mount holes to denote diameter of screw
+- [x] Add silkscreen for screw/mount holes to denote diameter of screw
 - [ ] Change PCB edge and button layout to make spacings reasonable numbers
