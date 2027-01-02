@@ -6874,6 +6874,12 @@
 		(path "/f2c4f236-4bb8-44bd-82bf-fd220b5ec4c5")
 		(sheetname "/")
 		(sheetfile "Leverless PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7333,7 +7339,7 @@
 			(at 6.29 -5.08)
 			(size 2.55 2.5)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "GND")
+			(net "/UP")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "8bff0592-b7ac-48ac-8eaa-f863d08fbe74")
@@ -7342,7 +7348,7 @@
 			(at -7.56 -2.54)
 			(size 2.55 2.5)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "/UP")
+			(net "GND")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "27c4eff7-b8cc-4b4b-9496-4a190d9e1e58")
@@ -12996,9 +13002,9 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(A1-GPIO28_ADC2-Pad34)")
+			(net "/BUTTON_LEDS")
 			(pinfunction "GPIO28_ADC2_34")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "918657a6-c223-4c44-bc95-0db1101c20bf")
 		)
 		(pad "34" smd roundrect
@@ -13006,9 +13012,9 @@
 			(size 3.2 1.6)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.5)
-			(net "unconnected-(A1-GPIO28_ADC2-Pad34)_1")
+			(net "/BUTTON_LEDS")
 			(pinfunction "GPIO28_ADC2_34")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "ad9dd3a6-db29-4707-ae11-1b53f95ac4cb")
 		)
 		(pad "35" thru_hole circle
@@ -15086,6 +15092,19 @@
 		(at 178.5 56.784 0)
 		(layer "F.SilkS")
 		(uuid "0f297aa3-0ed2-4cdc-a553-66575e3f9465")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "BUTTON_LEDS"
+		(at 178.5 66.944 0)
+		(layer "F.SilkS")
+		(uuid "72553d1a-3067-4e2f-b2cf-72d0bda33586")
 		(effects
 			(font
 				(size 1 1)
